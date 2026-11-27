@@ -1,0 +1,23 @@
+{
+  "name": "UrbanTrack Manaus · Mobilidade Urbana",
+  "short_name": "UrbanTrack",
+  "description": "Plataforma de rastreamento e gestão do transporte público de Manaus",
+  "start_url": "/usuario",
+  "display": "standalone",
+  "background_color": "#020B16",
+  "theme_color": "#0878D1",
+  "icons": [
+    {
+      "src": "/assets/branding/logo-icon.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/assets/branding/logo-icon.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

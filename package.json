@@ -1,0 +1,1 @@
+{"name":"urbantrack-manaus","private":true,"type":"module","scripts":{"dev":"vite --host 127.0.0.1","build":"vite build","test":"node --test web/route.test.js"},"dependencies":{"leaflet":"1.9.4","lucide-react":"^1.79.0","react":"^19.3.1","react-dom":"^19.3.1","recharts":"^3.11.1","three":"0.179.1"},"devDependencies":{"vite":"^7.3.8"}}

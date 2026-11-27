@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" fill="none">
+  <defs>
+    <linearGradient id="blueGlow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#22E1E6" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#00C8FF" stop-opacity="0.6"/>
+    </linearGradient>
+    <linearGradient id="domeFill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0878D1" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#00C8FF" stop-opacity="0.1"/>
+    </linearGradient>
+    <pattern id="gridPattern" width="10" height="10" patternUnits="userSpaceOnUse">
+      <path d="M 10 0 L 0 0 0 10" fill="none" stroke="#18577F" stroke-width="0.5" stroke-opacity="0.4"/>
+    </pattern>
+  </defs>
+
+  <!-- Background grid -->
+  <rect width="320" height="200" rx="8" fill="#061526"/>
+  <rect width="320" height="200" rx="8" fill="url(#gridPattern)"/>
+
+  <!-- Blueprint base coordinates and frame -->
+  <rect x="6" y="6" width="308" height="188" rx="6" stroke="#18577F" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="14" y="20" fill="#94ABC2" font-family="'JetBrains Mono', monospace" font-size="8" letter-spacing="1">TEATRO AMAZONAS · BLUEPRINT 1896</text>
+  <text x="250" y="20" fill="#22E1E6" font-family="'JetBrains Mono', monospace" font-size="8">ELEV. 01</text>
+
+  <!-- Ground platform -->
+  <line x1="30" y1="175" x2="290" y2="175" stroke="#00C8FF" stroke-width="2"/>
+  <line x1="40" y1="178" x2="280" y2="178" stroke="#18577F" stroke-width="1"/>
+
+  <!-- Main facade body -->
+  <rect x="60" y="95" width="200" height="80" stroke="#00C8FF" stroke-width="1.5" fill="#0A2138" fill-opacity="0.4"/>
+  <line x1="60" y1="135" x2="260" y2="135" stroke="#18577F" stroke-width="1"/>
+
+  <!-- Columns (lower tier) -->
+  <line x1="80" y1="135" x2="80" y2="175" stroke="#22E1E6" stroke-width="1.5"/>
+  <line x1="105" y1="135" x2="105" y2="175" stroke="#22E1E6" stroke-width="1.5"/>
+  <line x1="130" y1="135" x2="130" y2="175" stroke="#22E1E6" stroke-width="1.5"/>
+  <line x1="160" y1="135" x2="160" y2="175" stroke="#22E1E6" stroke-width="1.5"/>
+  <line x1="190" y1="135" x2="190" y2="175" stroke="#22E1E6" stroke-width="1.5"/>
+  <line x1="215" y1="135" x2="215" y2="175" stroke="#22E1E6" stroke-width="1.5"/>
+  <line x1="240" y1="135" x2="240" y2="175" stroke="#22E1E6" stroke-width="1.5"/>
+
+  <!-- Lower arched doors -->
+  <path d="M 90 175 V 150 A 6 6 0 0 1 102 150 V 175" stroke="#00C8FF" stroke-width="1" fill="none"/>
+  <path d="M 115 175 V 148 A 6 6 0 0 1 127 148 V 175" stroke="#00C8FF" stroke-width="1" fill="none"/>
+  <path d="M 145 175 V 145 A 15 15 0 0 1 175 145 V 175" stroke="#22E1E6" stroke-width="1.5" fill="none"/>
+  <path d="M 193 175 V 148 A 6 6 0 0 1 205 148 V 175" stroke="#00C8FF" stroke-width="1" fill="none"/>
+  <path d="M 218 175 V 150 A 6 6 0 0 1 230 150 V 175" stroke="#00C8FF" stroke-width="1" fill="none"/>
+
+  <!-- Upper tier windows with pediments -->
+  <path d="M 76 130 V 108 A 7 7 0 0 1 90 108 V 130" stroke="#00C8FF" stroke-width="1" fill="none"/>
+  <path d="M 101 130 V 106 A 7 7 0 0 1 115 106 V 130" stroke="#00C8FF" stroke-width="1" fill="none"/>
+  <path d="M 126 130 V 104 A 7 7 0 0 1 140 104 V 130" stroke="#00C8FF" stroke-width="1" fill="none"/>
+  <path d="M 152 130 V 102 A 8 8 0 0 1 168 102 V 130" stroke="#22E1E6" stroke-width="1.5" fill="none"/>
+  <path d="M 180 130 V 104 A 7 7 0 0 1 194 104 V 130" stroke="#00C8FF" stroke-width="1" fill="none"/>
+  <path d="M 205 130 V 106 A 7 7 0 0 1 219 106 V 130" stroke="#00C8FF" stroke-width="1" fill="none"/>
+  <path d="M 230 130 V 108 A 7 7 0 0 1 244 108 V 130" stroke="#00C8FF" stroke-width="1" fill="none"/>
+
+  <!-- Triangular Pediment -->
+  <polygon points="60,95 160,65 260,95" stroke="#00C8FF" stroke-width="1.5" fill="#0A2138" fill-opacity="0.3"/>
+  <polygon points="75,93 160,69 245,93" stroke="#18577F" stroke-width="1" fill="none"/>
+  <circle cx="160" cy="83" r="5" stroke="#22E1E6" stroke-width="1" fill="none"/>
+
+  <!-- Balustrade roof line -->
+  <line x1="55" y1="95" x2="265" y2="95" stroke="#22E1E6" stroke-width="1.5"/>
+
+  <!-- Dome Drum -->
+  <rect x="120" y="48" width="80" height="17" stroke="#00C8FF" stroke-width="1.2" fill="#0A2138"/>
+  <line x1="130" y1="48" x2="130" y2="65" stroke="#18577F" stroke-width="1"/>
+  <line x1="140" y1="48" x2="140" y2="65" stroke="#18577F" stroke-width="1"/>
+  <line x1="150" y1="48" x2="150" y2="65" stroke="#18577F" stroke-width="1"/>
+  <line x1="160" y1="48" x2="160" y2="65" stroke="#18577F" stroke-width="1"/>
+  <line x1="170" y1="48" x2="170" y2="65" stroke="#18577F" stroke-width="1"/>
+  <line x1="180" y1="48" x2="180" y2="65" stroke="#18577F" stroke-width="1"/>
+  <line x1="190" y1="48" x2="190" y2="65" stroke="#18577F" stroke-width="1"/>
+
+  <!-- The Famous Dome of Teatro Amazonas -->
+  <path d="M 125 48 C 125 24 195 24 195 48 Z" stroke="#22E1E6" stroke-width="2" fill="url(#domeFill)"/>
+  
+  <!-- Dome mosaic pattern ribbing lines -->
+  <path d="M 160 25 V 48" stroke="#00C8FF" stroke-width="1.2"/>
+  <path d="M 160 25 Q 148 35 142 48" stroke="#00C8FF" stroke-width="1"/>
+  <path d="M 160 25 Q 172 35 178 48" stroke="#00C8FF" stroke-width="1"/>
+  <path d="M 160 25 Q 138 38 132 48" stroke="#18577F" stroke-width="0.8"/>
+  <path d="M 160 25 Q 182 38 188 48" stroke="#18577F" stroke-width="0.8"/>
+  <ellipse cx="160" cy="38" rx="25" ry="4" stroke="#18577F" stroke-width="0.8" fill="none"/>
+
+  <!-- Lantern on top of Dome -->
+  <rect x="156" y="16" width="8" height="9" stroke="#22E1E6" stroke-width="1" fill="#0A2138"/>
+  <line x1="160" y1="10" x2="160" y2="16" stroke="#22E1E6" stroke-width="1.5"/>
+  <circle cx="160" cy="9" r="1.5" fill="#22E1E6"/>
+
+  <!-- Dimensions markers -->
+  <line x1="45" y1="95" x2="45" y2="175" stroke="#94ABC2" stroke-width="0.7" stroke-dasharray="2 2"/>
+  <path d="M 43 95 L 47 95 M 43 175 L 47 175" stroke="#94ABC2" stroke-width="0.7"/>
+  <text x="32" y="138" fill="#94ABC2" font-family="'JetBrains Mono', monospace" font-size="7" transform="rotate(-90 32 138)">h = 32m</text>
+</svg>
